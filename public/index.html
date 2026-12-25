@@ -847,7 +847,7 @@ body #footBill #dispatch #grenkeStart{background:#8e3022}
  <p>Created by Thomas Stonis</p><hr>
  <h3>Front Page Frame-Up</h3>
  <p>Starring Ivar, Loki and Nessie<br>as the Three Dog Detectives</p>
- 
+ <p>Music by Ted Weems and His Orchestra<br><i>Heartaches · Panhandle Pete<br>My Cutey’s Due at Two-to-Two Today<br>It Was Only a Sun Shower</i></p>
  <p>Historical map sheets from the U.S. Geological Survey.</p>
  <p>Inspired by real places in Illinois. The crime and its cast of crooks are fictional.</p>
  <small>© 2026 ShadowDog Digital Studios</small>
@@ -984,7 +984,7 @@ body #footBill #dispatch #grenkeStart{background:#8e3022}
  <p id="recordInfo"></p>
  <label class="pick">Add records <input type="file" accept="audio/*,.m4a,.flac,.ogg,.mp3,.wav" multiple id="records"></label>
  <button id="clearImports" hidden>Remove added files</button>
- <p class="deckHelp">Local tracks play without dance cues. Local files and track assignments last until you reload.</p>
+ <p class="deckHelp">The four included recordings have dance cues. Local tracks play without dance cues. Local files and track assignments last until you reload.</p>
  
  <section id="radioDesk" hidden><h3>Nessie’s radio desk</h3><p>Load voice and effects takes from the script kit by filename. These stay on your device for this session. Select Read line on a clue page to see the script.</p>
  <label class="pick">Load takes <input type="file" id="takeFiles" accept=".wav,.mp3,audio/mpeg,audio/wav" multiple></label>
@@ -2686,7 +2686,7 @@ function drawCity(t){
 // A single media element keeps the booth and the chase mutually exclusive.
 // Only the requested side is unpacked. Switching away saves the scene's place.
 const booth=choose('booth'),record=new Audio(),bins=[],sliders=[choose('volume'),choose('effects')];
-const order=[];
+const order=[{"key":"cutey","name":"My Cutey’s Due at Two-to-Two Today","year":1926,"start":0.095,"end":153.22,"seconds":153.5768,"gain":0.52481,"url":"cutey.mp3"},{"key":"pete","name":"Panhandle Pete","year":1932,"start":0.77,"end":140.45,"seconds":144.3585,"gain":1.21479,"url":"pete.mp3"},{"key":"shower","name":"It Was Only a Sun Shower","year":1927,"start":5.3,"end":175.9,"seconds":178.306,"gain":0.65163,"url":"shower.mp3"},{"key":"heartaches","name":"Heartaches","year":1933,"start":0.095,"end":159.97,"seconds":162.5629,"gain":0.90365,"url":"heartaches.mp3"}];
 
 const pressingCount=order.length,preview=choose('previewTrack'),position=choose('seekRecord');
 let vocalGain=1;
