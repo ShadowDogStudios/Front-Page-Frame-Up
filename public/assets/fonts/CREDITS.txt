@@ -1,0 +1,3 @@
+Front Page Frame-Up
+
+Barlow Condensed, Bebas Neue and Fraunces are included with their respective SIL Open Font License texts in this directory. Keep the license files with the fonts when distributing the game.
